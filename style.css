@@ -1,0 +1,100 @@
+
+:root {
+  --bg-color: #181824;
+  --primary: #2A2E45;
+  --accent: #19A7CE;
+  --text: #F4F4F9;
+  --btn-bg: #fff;
+  --btn-text: #333;
+  --btn-hover: #19A7CE;
+  --btn-hover-text: #fff;
+  --lap-bg: #202040;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  background: var(--bg-color);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.stopwatch-container {
+  background: var(--primary);
+  padding: 2.5rem 2rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 32px 0 rgba(25, 167, 206, 0.18);
+  min-width: 340px;
+}
+.stopwatch-time {
+  font-size: 3rem;
+  text-align: center;
+  letter-spacing: 2px;
+  margin-bottom: 1.4rem;
+  color: var(--accent);
+  font-weight: bold;
+}
+.stopwatch-btns {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1.7rem;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.stopwatch-btns button {
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  min-width: 90px;
+  margin: 4px 0;
+}
+.stopwatch-btns button:hover,
+.stopwatch-btns button.active {
+  background: var(--btn-hover);
+  color: var(--btn-hover-text);
+}
+.laps-container {
+  background: var(--lap-bg);
+  border-radius: 0.6rem;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 0.7rem 0.5rem;
+  margin-top: 0.9rem;
+}
+.lap-time {
+  color: var(--text);
+  padding: 0.25rem 0.75rem;
+  margin: 0;
+  border-bottom: 1px solid #3332;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+}
+.lap-time:last-child {
+  border-bottom: none;
+}
+@media (max-width: 500px) {
+  .stopwatch-container {
+    min-width: 95vw;
+    padding: 1.2rem 0.2rem;
+  }
+  .stopwatch-time { font-size: 2.1rem; }
+}
+.stopwatch-header {
+  background: #000;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  padding: 1rem 0;
+  border-radius: 0.7rem 0.7rem 0 0;
+  margin-bottom: 1.2rem;
+  letter-spacing: 2px;
+}
